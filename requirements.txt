@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+msal
+python-dotenv
+google-generativeai
+pandas
+plotly
+streamlit
